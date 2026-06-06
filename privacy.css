@@ -1,0 +1,162 @@
+/* ============================================================
+   Privacy Policy — page-specific styles
+   (extends the main styles.css dark navy theme)
+   ============================================================ */
+
+.pp-back-btn {
+  padding: 9px 18px;
+  font-size: .88rem;
+}
+
+/* ---- Hero heading ---- */
+.pp-main {
+  padding-top: 120px;
+  padding-bottom: 100px;
+  min-height: 100dvh;
+}
+
+.pp-header {
+  max-width: 720px;
+  margin-bottom: 56px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+}
+
+.pp-header h1 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  color: var(--heading);
+  margin: 12px 0 14px;
+}
+
+.pp-meta {
+  font-size: .92rem;
+  color: var(--text-mute);
+}
+
+/* ---- Body ---- */
+.pp-body {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ---- Sections ---- */
+.pp-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 36px;
+  box-shadow: var(--shadow-sm);
+}
+
+.pp-section h2 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--heading);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.pp-section p {
+  color: var(--text-dim);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.pp-section p + p {
+  margin-top: 12px;
+}
+
+.pp-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pp-section ul li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--text-dim);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.pp-section ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: .7;
+}
+
+.pp-section a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--dur);
+}
+
+.pp-section a:hover {
+  color: var(--heading);
+}
+
+.pp-section strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pp-address {
+  margin-top: 12px;
+  padding: 16px 18px;
+  background: rgba(76, 196, 247, .05);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--text-dim);
+  line-height: 1.9;
+}
+.pp-address a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pp-address a:hover { color: var(--heading); }
+
+.pp-section code {
+  font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace;
+  font-size: .88rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+
+/* ---- Footer link ---- */
+.footer-link {
+  font-size: .9rem;
+  color: var(--text-mute);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--dur);
+}
+.footer-link:hover { color: var(--accent); }
+
+/* ---- Responsive ---- */
+@media (max-width: 600px) {
+  .pp-section {
+    padding: 22px 20px;
+  }
+  .pp-back-btn {
+    display: none;
+  }
+}

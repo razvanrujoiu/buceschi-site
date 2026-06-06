@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-i18n="meta.description"
+    content="Dr. Buceschi — orthopedic surgeon specializing in joint reconstruction, sports injuries and minimally invasive surgery." />
+  <title>Buceschi.ro — Orthopedic Surgeon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Noto+Sans:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#about" class="skip-link" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- Decorative parallax background layers -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="blob blob--1" data-parallax="0.18"></div>
+    <div class="blob blob--2" data-parallax="-0.12"></div>
+    <div class="grid-lines" data-parallax="0.05"></div>
+  </div>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Buceschi.ro home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3" />
+            <path d="M16 3v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3" />
+            <path d="M8 15v3a2 2 0 0 1-2 2" />
+            <path d="M16 15v3a2 2 0 0 0 2 2" />
+            <line x1="9" y1="9" x2="15" y2="9" />
+            <line x1="9" y1="13" x2="15" y2="13" />
+          </svg>
+        </span>
+        <span class="brand-text">Buceschi<span class="brand-dot">.ro</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-i18n="nav.about">About Me</a>
+        <a href="#articles" data-i18n="nav.articles">Articles</a>
+        <a href="#colleagues" data-i18n="nav.colleagues">Colleagues</a>
+        <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language toggle -->
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="ro" aria-pressed="false">RO</button>
+        </div>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-parallax" data-parallax="0.25" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="eyebrow" data-i18n="hero.eyebrow">Orthopedics &amp; Trauma Surgery</span>
+          <h1 class="hero-title" data-i18n="hero.title">Restoring movement, restoring lives.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Dr. Buceschi is an orthopedic surgeon dedicated to joint reconstruction,
+            sports injuries and minimally invasive techniques — combining precision
+            with compassionate, patient-first care.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaPrimary">Book a consultation</a>
+            <a href="#about" class="btn btn--ghost" data-i18n="hero.ctaSecondary">Learn more</a>
+          </div>
+          <ul class="hero-stats">
+            <li>
+              <strong data-count="18">18</strong><span data-i18n="hero.stat1">Years of practice</span>
+            </li>
+            <li>
+              <strong data-count="4500">4500</strong><span data-i18n="hero.stat2">Surgeries performed</span>
+            </li>
+            <li>
+              <strong data-count="12">12</strong><span data-i18n="hero.stat3">Published studies</span>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal" data-parallax="-0.08">
+          <figure class="hero-card">
+            <div class="hero-card-glow" aria-hidden="true"></div>
+            <img class="hero-photo" src="assets/doctor.jpg" alt="Dr. A. Buceschi, orthopedic surgeon"
+              onerror="this.classList.add('is-missing')" />
+            <div class="hero-portrait" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="60" cy="42" r="22" />
+                <path d="M22 104c0-21 17-32 38-32s38 11 38 32" />
+              </svg>
+            </div>
+            <figcaption class="hero-card-caption">
+              <p class="hero-card-name">Dr. A. Buceschi</p>
+              <p class="hero-card-role" data-i18n="hero.cardRole">MD, Orthopedic Surgeon</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-hidden="true">
+        <span class="scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ME ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="about.kicker">About Me</span>
+          <h2 class="section-title" data-i18n="about.title">A surgeon who listens before he operates</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p data-i18n="about.p1">
+              With nearly two decades of experience, Dr. Buceschi specializes in
+              hip and knee replacement, arthroscopic surgery and the treatment of
+              complex fractures. He trained across leading European centers and
+              brings the latest minimally invasive protocols to every patient.
+            </p>
+            <p data-i18n="about.p2">
+              He believes recovery starts with understanding. Every treatment plan
+              is built around your goals — whether that is returning to sport,
+              walking pain-free, or simply moving with confidence again.
+            </p>
+            <ul class="about-list">
+              <li data-i18n="about.li1">Joint reconstruction &amp; replacement</li>
+              <li data-i18n="about.li2">Sports injury &amp; arthroscopy</li>
+              <li data-i18n="about.li3">Trauma &amp; fracture care</li>
+              <li data-i18n="about.li4">Minimally invasive surgery</li>
+            </ul>
+          </div>
+          <div class="about-aside reveal">
+            <div class="credential">
+              <span class="credential-year">2006</span>
+              <span class="credential-text" data-i18n="about.cred1">MD, University of Medicine &amp; Pharmacy</span>
+            </div>
+            <div class="credential">
+              <span class="credential-year">2012</span>
+              <span class="credential-text" data-i18n="about.cred2">Fellowship in Joint Reconstruction</span>
+            </div>
+            <div class="credential">
+              <span class="credential-year">2016</span>
+              <span class="credential-text" data-i18n="about.cred3">Board-certified Orthopedic Surgeon</span>
+            </div>
+            <div class="credential">
+              <span class="credential-year">2021</span>
+              <span class="credential-text" data-i18n="about.cred4">Head of Orthopedics, Regional Hospital</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARTICLES ============ -->
+    <section class="section section--muted" id="articles">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="articles.kicker">Articles</span>
+          <h2 class="section-title" data-i18n="articles.title">Insights &amp; research</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <span class="card-tag" data-i18n="articles.tag1">Joint Health</span>
+            <h3 data-i18n="articles.a1Title">When is a knee replacement the right choice?</h3>
+            <p data-i18n="articles.a1Text">Understanding the signs, the timing, and what modern implants mean for your recovery.</p>
+            <a href="#" class="card-link" data-i18n="articles.read">Read article →</a>
+          </article>
+          <article class="card reveal">
+            <span class="card-tag" data-i18n="articles.tag2">Sports Medicine</span>
+            <h3 data-i18n="articles.a2Title">Returning to sport after an ACL injury</h3>
+            <p data-i18n="articles.a2Text">A practical timeline for rehabilitation and how to avoid re-injury.</p>
+            <a href="#" class="card-link" data-i18n="articles.read">Read article →</a>
+          </article>
+          <article class="card reveal">
+            <span class="card-tag" data-i18n="articles.tag3">Recovery</span>
+            <h3 data-i18n="articles.a3Title">Minimally invasive surgery: faster recovery, less pain</h3>
+            <p data-i18n="articles.a3Text">How smaller incisions and modern technique change the patient experience.</p>
+            <a href="#" class="card-link" data-i18n="articles.read">Read article →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLEAGUES ============ -->
+    <section class="section" id="colleagues">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="colleagues.kicker">Colleagues</span>
+          <h2 class="section-title" data-i18n="colleagues.title">A trusted multidisciplinary team</h2>
+        </div>
+        <div class="team-grid">
+          <figure class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">MP</div>
+            <figcaption>
+              <p class="team-name">Dr. Maria Popescu</p>
+              <p class="team-role" data-i18n="colleagues.role1">Anesthesiology</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">RI</div>
+            <figcaption>
+              <p class="team-name">Dr. Radu Ionescu</p>
+              <p class="team-role" data-i18n="colleagues.role2">Physical Therapy</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">EV</div>
+            <figcaption>
+              <p class="team-name">Dr. Elena Vasile</p>
+              <p class="team-role" data-i18n="colleagues.role3">Radiology</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">AD</div>
+            <figcaption>
+              <p class="team-name">Dr. Andrei Dumitru</p>
+              <p class="team-role" data-i18n="colleagues.role4">Sports Rehab</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--muted" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="testimonials.kicker">Testimonials</span>
+          <h2 class="section-title" data-i18n="testimonials.title">What patients say</h2>
+        </div>
+        <div class="quote-grid">
+          <blockquote class="quote reveal">
+            <p data-i18n="testimonials.q1">"I walked again without pain three weeks after my hip surgery. Dr. Buceschi explained every step and I never felt rushed."</p>
+            <footer><span data-i18n="testimonials.n1">Ioana M.</span></footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p data-i18n="testimonials.q2">"After my ACL tear I thought my football days were over. A year later I'm back on the pitch. Forever grateful."</p>
+            <footer><span data-i18n="testimonials.n2">Cristian D.</span></footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p data-i18n="testimonials.q3">"Calm, precise and genuinely kind. The whole team made a frightening time feel manageable."</p>
+            <footer><span data-i18n="testimonials.n3">Gabriela P.</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="contact-info reveal">
+            <span class="section-kicker" data-i18n="contact.kicker">Contact</span>
+            <h2 class="section-title" data-i18n="contact.title">Book a consultation</h2>
+            <p data-i18n="contact.lead">Tell us a little about what you're experiencing and we'll be in touch to find a time that works for you.</p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span data-i18n="contact.address">Str. Sănătății 12, Bucharest, Romania</span>
+              </li>
+              <li>
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </span>
+                <a href="tel:+40211234567">+40 21 123 4567</a>
+              </li>
+              <li>
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <a href="mailto:office@buceschi.ro">office@buceschi.ro</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name" data-i18n="contact.name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <span class="field-error" data-i18n="contact.errName">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="contact.email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <span class="field-error" data-i18n="contact.errEmail">Please enter a valid email.</span>
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="contact.message">How can we help?</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <span class="field-error" data-i18n="contact.errMessage">Please add a short message.</span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.submit">Send request</button>
+            <p class="form-success" id="formSuccess" role="status" data-i18n="contact.success">Thank you — your request has been sent.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand-text">Buceschi<span class="brand-dot">.ro</span></span>
+      <p data-i18n="footer.copy">© 2026 Dr. Buceschi. All rights reserved.</p>
+      <a href="privacy.html" class="footer-link" data-i18n="footer.privacy">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
