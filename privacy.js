@@ -22,7 +22,7 @@ const I18N = {
 
     'pp.s3Title': '3. Legal Basis for Processing',
     'pp.s3Text1': 'Your data is processed on the basis of your explicit consent (Article 6(1)(a) GDPR), given when you submit the contact form.',
-    'pp.s3Text2': 'You may withdraw your consent at any time by contacting us at office@buceschi.ro. Withdrawal of consent does not affect the lawfulness of processing carried out before withdrawal.',
+    'pp.s3Text2': 'You may withdraw your consent at any time by contacting us at dan_buceschi@yahoo.com. Withdrawal of consent does not affect the lawfulness of processing carried out before withdrawal.',
 
     'pp.s4Title': '4. How We Use Your Data',
     'pp.s4Intro': 'Your personal data is used exclusively to:',
@@ -49,7 +49,7 @@ const I18N = {
     'pp.s8Li5': 'Right to data portability — receive your data in a structured, machine-readable format.',
     'pp.s8Li6': 'Right to object — object to processing based on legitimate interests.',
     'pp.s8Li7': 'Right to withdraw consent — at any time, without affecting prior lawful processing.',
-    'pp.s8Footer': 'To exercise any of these rights, please contact us at office@buceschi.ro. We will respond within 30 days.',
+    'pp.s8Footer': 'To exercise any of these rights, please contact us at dan_buceschi@yahoo.com. We will respond within 30 days.',
 
     'pp.s9Title': '9. Right to Lodge a Complaint',
     'pp.s9Intro': 'If you believe we have not handled your data correctly, you have the right to lodge a complaint with the Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP):',
@@ -65,7 +65,7 @@ const I18N = {
     'pp.s12Title': '12. Contact',
     'pp.s12Intro': 'For any questions regarding this Privacy Policy or the processing of your personal data, please contact us:',
 
-    'footer.copy': '© 2026 Dr. Buceschi. All rights reserved.',
+    'footer.copy': '© 2026 Dr. Dan Buceschi. All rights reserved.',
     'footer.privacy': 'Privacy Policy'
   },
 
@@ -88,7 +88,7 @@ const I18N = {
 
     'pp.s3Title': '3. Temeiul Legal al Prelucrării',
     'pp.s3Text1': 'Datele tale sunt prelucrate pe baza consimțământului tău explicit (Art. 6 alin. (1) lit. (a) GDPR), acordat la momentul trimiterii formularului de contact.',
-    'pp.s3Text2': 'Îți poți retrage consimțământul oricând, contactându-ne la office@buceschi.ro. Retragerea consimțământului nu afectează legalitatea prelucrării efectuate anterior.',
+    'pp.s3Text2': 'Îți poți retrage consimțământul oricând, contactându-ne la dan_buceschi@yahoo.com. Retragerea consimțământului nu afectează legalitatea prelucrării efectuate anterior.',
 
     'pp.s4Title': '4. Cum Utilizăm Datele Tale',
     'pp.s4Intro': 'Datele tale cu caracter personal sunt utilizate exclusiv pentru:',
@@ -115,7 +115,7 @@ const I18N = {
     'pp.s8Li5': 'Dreptul la portabilitatea datelor — primește datele tale într-un format structurat, lizibil de mașină.',
     'pp.s8Li6': 'Dreptul la opoziție — opune-te prelucrării bazate pe interese legitime.',
     'pp.s8Li7': 'Dreptul de a retrage consimțământul — oricând, fără a afecta legalitatea prelucrării anterioare.',
-    'pp.s8Footer': 'Pentru a exercita oricare dintre aceste drepturi, contactează-ne la office@buceschi.ro. Vom răspunde în termen de 30 de zile.',
+    'pp.s8Footer': 'Pentru a exercita oricare dintre aceste drepturi, contactează-ne la dan_buceschi@yahoo.com. Vom răspunde în termen de 30 de zile.',
 
     'pp.s9Title': '9. Dreptul de a Depune o Plângere',
     'pp.s9Intro': 'Dacă consideri că nu am gestionat corect datele tale, ai dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP):',
@@ -131,7 +131,7 @@ const I18N = {
     'pp.s12Title': '12. Contact',
     'pp.s12Intro': 'Pentru orice întrebări privind această Politică de Confidențialitate sau prelucrarea datelor tale cu caracter personal, contactează-ne:',
 
-    'footer.copy': '© 2026 Dr. Buceschi. Toate drepturile rezervate.',
+    'footer.copy': '© 2026 Dr. Dan Buceschi. Toate drepturile rezervate.',
     'footer.privacy': 'Politică de Confidențialitate'
   }
 };
